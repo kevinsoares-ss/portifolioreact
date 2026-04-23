@@ -1,0 +1,36 @@
+body{
+    background-color:#D7F5DC ;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+body{
+     font-family: 'Poppins', sans-serif;
+}
+.container {
+width: 100%;   
+  height: auto;    
+}
+.rodape {
+max-width: 100%;
+}
+
+.icon-box {
+  width: 100px;
+  height: 56px;
+  background-color: #dff5ee;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  }
+
+  
+.icon { 
+ margin-top: 200px;
+ padding: 0px 0px; 
+ color: #1fa97b;
+margin-left:0%; 
+
+ 
+  
+}
